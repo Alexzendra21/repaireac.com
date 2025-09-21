@@ -1,0 +1,118 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* RepaireAC Professional Design System - Premium HVAC Service Theme */
+
+@layer base {
+  :root {
+    --background: 0 0% 98%;
+    --foreground: 220 30% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 30% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 30% 15%;
+
+    /* Professional Blue Theme */
+    --primary: 215 84% 35%;
+    --primary-foreground: 0 0% 98%;
+    --primary-glow: 215 84% 45%;
+
+    /* Trust-building Secondary */
+    --secondary: 215 25% 96%;
+    --secondary-foreground: 215 84% 35%;
+
+    /* Professional Accent - Clean White */
+    --accent: 0 0% 98%;
+    --accent-foreground: 215 84% 35%;
+
+    --muted: 215 20% 94%;
+    --muted-foreground: 215 15% 55%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 215 20% 88%;
+    --input: 215 20% 88%;
+    --ring: 215 84% 35%;
+
+    --radius: 0.5rem;
+
+    /* Custom Professional Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-glow)));
+    --gradient-hero: linear-gradient(135deg, hsl(215 84% 35%), hsl(215 84% 45%));
+    --gradient-service: linear-gradient(180deg, hsl(0 0% 100%), hsl(215 25% 98%));
+    
+    /* Professional Shadows */
+    --shadow-professional: 0 4px 20px -4px hsl(215 84% 35% / 0.15);
+    --shadow-card: 0 2px 10px -2px hsl(215 20% 20% / 0.1);
+    
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .dark {
+    --background: 220 30% 8%;
+    --foreground: 0 0% 95%;
+
+    --card: 220 30% 10%;
+    --card-foreground: 0 0% 95%;
+
+    --popover: 220 30% 10%;
+    --popover-foreground: 0 0% 95%;
+
+    --primary: 215 84% 45%;
+    --primary-foreground: 220 30% 8%;
+
+    --secondary: 220 30% 15%;
+    --secondary-foreground: 0 0% 95%;
+
+    --accent: 0 0% 95%;
+    --accent-foreground: 215 84% 45%;
+
+    --muted: 220 30% 15%;
+    --muted-foreground: 215 20% 65%;
+
+    --destructive: 0 75% 55%;
+    --destructive-foreground: 0 0% 95%;
+
+    --border: 220 30% 18%;
+    --input: 220 30% 18%;
+    --ring: 215 84% 45%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-semibold tracking-tight;
+  }
+}
+
+@layer components {
+  /* Professional Service Cards */
+  .service-card {
+    @apply bg-card rounded-xl p-6 shadow-[var(--shadow-card)] border border-border/50 
+           hover:shadow-[var(--shadow-professional)] transition-all duration-300 
+           hover:-translate-y-1;
+  }
+
+  /* Hero Gradient Background */
+  .hero-gradient {
+    background: var(--gradient-hero);
+  }
+
+  /* Professional Button Animations */
+  .btn-professional {
+    @apply transition-all duration-300 hover:shadow-[var(--shadow-professional)] hover:-translate-y-0.5;
+  }
+}
